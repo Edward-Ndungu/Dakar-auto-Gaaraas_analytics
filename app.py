@@ -447,6 +447,7 @@ with tab_scraper:
                     st.info(f"Appended {len(scraped_df)} rows to SQLite table `{table_target}`.")
             except Exception as exc:
                 st.error(f"Scraping error: {exc}")
+                
 
 with tab_raw:
     show_section_banner("raw_data_bg.jpg", "Raw Web Scraper Data")
@@ -527,3 +528,4 @@ with tab_eval:
             components.iframe(kobo_eval_url, height=600, scrolling=True)
         else:
             st.info("Paste your KoboToolbox Evaluation Form URL in the sidebar to display and embed it.")
+
